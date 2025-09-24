@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="nuget.config" />
+  </Folder>
+  <Project Path="ApiService/ApiService.csproj" />
+  <Project Path="Web/Web.csproj" />
+  <Project Path="DashboardLauncher/DashboardLauncher.csproj" Id="8877f9e0-d156-472e-acaa-22117266cd3c" />
+</Solution>
